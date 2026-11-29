@@ -1,0 +1,15 @@
+# Arquivos executaveis
+*.exe
+*.o
+*.out
+
+# Arquivos de armazenamento
+livros.txt
+usuarios.txt
+emprestimos.txt
+
+# Backups automaticos
+*_backup.txt
+
+# Configuracoes do VS Code
+.vscode/
