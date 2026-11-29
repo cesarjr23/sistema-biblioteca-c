@@ -113,6 +113,11 @@ Todas as etapas planejadas foram concluídas com sucesso.
 
 Consolidar os conhecimentos fundamentais da linguagem C por meio do desenvolvimento de uma aplicação prática, aplicando lógica de programação, organização de código, estruturas de dados e armazenamento persistente.
 
+## Manual do usuário
+
+Para consultar as instruções de instalação, execução e utilização
+das funcionalidades do sistema, acesse o [Manual do Usuário](MANUAL.md).
+
 ## Autor
 
 **Júlio César de Paula Júnior**
